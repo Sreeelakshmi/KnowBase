@@ -1,0 +1,90 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 1109 >>
+stream
+BT /F2 15 Tf 54 742 Td (Expert Systems Case Study: MYCIN and DENDRAL) Tj ET
+BT /F1 10.5 Tf 54 720 Td (Page 1 of 3 - Classic Symbolic AI Milestones) Tj ET
+BT /F2 12 Tf 54 697 Td (1. Overview of Expert Systems) Tj ET
+BT /F1 10.5 Tf 54 679 Td (An Expert System is an interactive symbolic AI program designed to emulate the) Tj ET
+BT /F1 10.5 Tf 54 664 Td (decision-making ability of a human specialist. Expert Systems rely on explicitly) Tj ET
+BT /F1 10.5 Tf 54 649 Td (encoded IF-THEN rules rather than machine learning training pipelines.) Tj ET
+BT /F2 12 Tf 54 626 Td (2. The DENDRAL Project \(1965\)) Tj ET
+BT /F1 10.5 Tf 54 608 Td (DENDRAL was initiated in 1965 at Stanford University by Edward Feigenbaum,) Tj ET
+BT /F1 10.5 Tf 54 593 Td (Bruce Buchanan, and Joshua Lederberg. DENDRAL analyzed mass spectrometry data) Tj ET
+BT /F1 10.5 Tf 54 578 Td (to deduce the molecular structure of unknown organic compounds.) Tj ET
+BT /F1 10.5 Tf 54 563 Td (DENDRAL demonstrated that domain-specific heuristics can outperform general) Tj ET
+BT /F1 10.5 Tf 54 548 Td (search methods on real scientific problems.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 1225 >>
+stream
+BT /F2 15 Tf 54 742 Td (3. The MYCIN Medical Diagnosis System \(1972\)) Tj ET
+BT /F1 10.5 Tf 54 720 Td (MYCIN was developed in 1972 at Stanford University by Edward Shortliffe and) Tj ET
+BT /F1 10.5 Tf 54 705 Td (colleagues. MYCIN diagnosed infectious blood diseases and recommended) Tj ET
+BT /F1 10.5 Tf 54 690 Td (appropriate antibiotic therapies based on patient symptoms and lab tests.) Tj ET
+BT /F1 10.5 Tf 54 675 Td (MYCIN contained approximately 600 production rules and used backward chaining) Tj ET
+BT /F1 10.5 Tf 54 660 Td (to ask targeted follow-up questions during clinical consultation.) Tj ET
+BT /F1 10.5 Tf 54 645 Td (In clinical evaluations, MYCIN achieved 69 percent acceptability among medical) Tj ET
+BT /F1 10.5 Tf 54 630 Td (experts, matching or exceeding the diagnostic accuracy of junior physicians.) Tj ET
+BT /F2 12 Tf 54 607 Td (4. Certainty Factors and Transparency) Tj ET
+BT /F1 10.5 Tf 54 589 Td (MYCIN introduced certainty factors ranging from -1.0 to +1.0 to represent) Tj ET
+BT /F1 10.5 Tf 54 574 Td (confidence in diagnostic hypotheses. Crucially, MYCIN could explain why each) Tj ET
+BT /F1 10.5 Tf 54 559 Td (question was asked and how each recommendation was derived from active rules.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1082 >>
+stream
+BT /F2 15 Tf 54 742 Td (5. Evaluation Metrics for Symbolic Question Answering) Tj ET
+BT /F1 10.5 Tf 54 720 Td (Evaluating a Document Question Answering System requires measuring both) Tj ET
+BT /F1 10.5 Tf 54 705 Td (retrieval quality and answer correctness. Standard evaluation metrics include) Tj ET
+BT /F1 10.5 Tf 54 690 Td (Answer Accuracy, Precision, Recall, F1-Score, and Response Time.) Tj ET
+BT /F1 10.5 Tf 54 675 Td (Precision measures the proportion of retrieved answer tokens that match the) Tj ET
+BT /F1 10.5 Tf 54 660 Td (expected answer. Recall measures the proportion of expected answer tokens) Tj ET
+BT /F1 10.5 Tf 54 645 Td (successfully captured by the system output.) Tj ET
+BT /F1 10.5 Tf 54 630 Td (The F1-Score calculates the harmonic mean of Precision and Recall.) Tj ET
+BT /F2 12 Tf 54 607 Td (6. Key Takeaways for University AI Assignments) Tj ET
+BT /F1 10.5 Tf 54 589 Td (Symbolic systems guarantee full auditability because every answer links back) Tj ET
+BT /F1 10.5 Tf 54 574 Td (to a verified document page, section heading, and logical rule trace.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000001434 00000 n 
+0000001570 00000 n 
+0000002847 00000 n 
+0000002983 00000 n 
+0000004117 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+4254
+%%EOF

@@ -1,0 +1,14 @@
+# Core Web Dashboard & Data Handling
+streamlit>=1.39.0
+pandas>=2.2.0
+altair>=5.4.0
+plotly>=5.24.0
+
+# Document Processing (PDF, DOCX, TXT)
+PyMuPDF>=1.24.0
+pdfplumber>=0.10.3
+pypdf>=5.1.0
+python-docx>=1.1.0
+
+# Note: No NLP libraries (NLTK, spaCy, Transformers), no vector databases,
+# no embedding models, and no LLM/RAG APIs are used anywhere in this project.

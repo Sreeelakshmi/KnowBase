@@ -1,0 +1,182 @@
+[
+  {
+    "case_id": "Q01",
+    "category": "DEFINITION",
+    "question": "What is Artificial Intelligence?",
+    "expected_answer": "Artificial Intelligence is a branch of computer science focused on building systems capable of performing tasks that typically require human cognitive abilities.",
+    "expected_keywords": ["branch", "computer science", "human", "cognitive"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q02",
+    "category": "WHAT",
+    "question": "What does Artificial Intelligence enable machines to do?",
+    "expected_answer": "Artificial Intelligence enables machines to perform tasks that normally require human intelligence.",
+    "expected_keywords": ["machines", "perform", "tasks", "human intelligence"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q03",
+    "category": "WHO",
+    "question": "Who coined the term Artificial Intelligence?",
+    "expected_answer": "In 1956, John McCarthy coined the term Artificial Intelligence during the Dartmouth Conference at Dartmouth College in Hanover, New Hampshire.",
+    "expected_keywords": ["John McCarthy", "coined", "1956"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q04",
+    "category": "WHEN",
+    "question": "When did Alan Turing publish Computing Machinery and Intelligence?",
+    "expected_answer": "In 1950, Alan Turing published a landmark paper titled Computing Machinery and Intelligence and introduced the Turing Test to evaluate machine intelligence.",
+    "expected_keywords": ["1950", "Alan Turing", "Turing Test"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q05",
+    "category": "WHERE",
+    "question": "Where was the Dartmouth Conference held?",
+    "expected_answer": "In 1956, John McCarthy coined the term Artificial Intelligence during the Dartmouth Conference at Dartmouth College in Hanover, New Hampshire.",
+    "expected_keywords": ["Dartmouth College", "Hanover", "New Hampshire"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q06",
+    "category": "DEFINITION",
+    "question": "What is Knowledge Representation?",
+    "expected_answer": "Knowledge Representation is the process of encoding domain information into structured symbols so a computer program can reason about it.",
+    "expected_keywords": ["encoding", "domain", "structured symbols", "reason"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q07",
+    "category": "DEFINITION",
+    "question": "What is an Inverted Index?",
+    "expected_answer": "An Inverted Index maps keywords to the exact sentences and sections where those keywords appear, enabling fast deterministic retrieval.",
+    "expected_keywords": ["maps", "keywords", "sentences", "sections"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q08",
+    "category": "HOW",
+    "question": "How does forward chaining work in a rule-based inference engine?",
+    "expected_answer": "Forward chaining starts from known facts and fires applicable rules until a goal is reached.",
+    "expected_keywords": ["known facts", "fires", "applicable rules", "goal"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q09",
+    "category": "WHY",
+    "question": "Why do rule-based systems provide complete transparency?",
+    "expected_answer": "Rule-based systems provide complete transparency because every decision can be traced back to specific activated rules and source facts.",
+    "expected_keywords": ["traced", "activated rules", "source facts"],
+    "expected_document": "artificial_intelligence_overview.txt",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q10",
+    "category": "LIST",
+    "question": "What are the four primary components of a Knowledge-Based System?",
+    "expected_answer": "A classic Knowledge-Based System consists of four primary components: a Knowledge Base, an Inference Engine, a Working Memory, and an Explanation Module.",
+    "expected_keywords": ["Knowledge Base", "Inference Engine", "Working Memory", "Explanation Module"],
+    "expected_document": "knowledge_based_systems_guide.docx",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q11",
+    "category": "NUMERICAL",
+    "question": "How many production rules did MYCIN contain?",
+    "expected_answer": "MYCIN contained approximately 600 production rules and used backward chaining to ask targeted follow-up questions during clinical consultation.",
+    "expected_keywords": ["600", "production rules", "MYCIN"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 2,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q12",
+    "category": "WHEN",
+    "question": "When was DENDRAL initiated at Stanford University?",
+    "expected_answer": "DENDRAL was initiated in 1965 at Stanford University by Edward Feigenbaum, Bruce Buchanan, and Joshua Lederberg.",
+    "expected_keywords": ["1965", "Stanford University", "DENDRAL"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 1,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q13",
+    "category": "WHO",
+    "question": "Who developed MYCIN at Stanford University?",
+    "expected_answer": "MYCIN was developed in 1972 at Stanford University by Edward Shortliffe and colleagues.",
+    "expected_keywords": ["Edward Shortliffe", "MYCIN", "1972"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 2,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q14",
+    "category": "NUMERICAL",
+    "question": "What percentage acceptability did MYCIN achieve in clinical evaluations?",
+    "expected_answer": "In clinical evaluations, MYCIN achieved 69 percent acceptability among medical experts, matching or exceeding the diagnostic accuracy of junior physicians.",
+    "expected_keywords": ["69", "percent", "acceptability", "MYCIN"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 2,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q15",
+    "category": "NUMERICAL",
+    "question": "What range did MYCIN certainty factors span?",
+    "expected_answer": "MYCIN introduced certainty factors ranging from -1.0 to +1.0 to represent confidence in diagnostic hypotheses.",
+    "expected_keywords": ["-1.0", "+1.0", "certainty factors"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 2,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q16",
+    "category": "DEFINITION",
+    "question": "What does the F1-Score calculate?",
+    "expected_answer": "The F1-Score calculates the harmonic mean of Precision and Recall.",
+    "expected_keywords": ["harmonic mean", "Precision", "Recall"],
+    "expected_document": "expert_systems_case_study.pdf",
+    "expected_page": 3,
+    "is_answerable": true
+  },
+  {
+    "case_id": "Q17",
+    "category": "UNANSWERABLE",
+    "question": "Who won the FIFA World Cup in 2022?",
+    "expected_answer": "Sorry, the uploaded document does not contain sufficient information to answer this question.",
+    "expected_keywords": [],
+    "expected_document": "",
+    "expected_page": null,
+    "is_answerable": false
+  },
+  {
+    "case_id": "Q18",
+    "category": "UNANSWERABLE",
+    "question": "What is the boiling point of liquid nitrogen?",
+    "expected_answer": "Sorry, the uploaded document does not contain sufficient information to answer this question.",
+    "expected_keywords": [],
+    "expected_document": "",
+    "expected_page": null,
+    "is_answerable": false
+  }
+]

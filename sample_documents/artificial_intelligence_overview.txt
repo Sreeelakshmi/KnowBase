@@ -1,0 +1,31 @@
+1. Introduction to Artificial Intelligence
+
+Artificial Intelligence is a branch of computer science focused on building systems capable of performing tasks that typically require human cognitive abilities. Artificial Intelligence enables machines to perform tasks that normally require human intelligence. These tasks include logical reasoning, problem solving, knowledge representation, planning, and decision making.
+
+Modern Artificial Intelligence encompasses both symbolic approaches and statistical approaches. Symbolic Artificial Intelligence relies on explicit rules, structured facts, and logical inference rather than statistical neural networks.
+
+2. History and Key Milestones
+
+The foundations of Artificial Intelligence were established during the mid-twentieth century. In 1950, Alan Turing published a landmark paper titled Computing Machinery and Intelligence and introduced the Turing Test to evaluate machine intelligence.
+
+In 1956, John McCarthy coined the term Artificial Intelligence during the Dartmouth Conference at Dartmouth College in Hanover, New Hampshire. The Dartmouth Conference is widely recognized as the formal birthplace of Artificial Intelligence as an academic discipline.
+
+In 1965, Edward Feigenbaum and Joshua Lederberg developed DENDRAL at Stanford University to identify organic chemical structures using rule-based inference. In 1972, Edward Shortliffe created MYCIN at Stanford University to diagnose bacterial blood infections using approximately 600 production rules.
+
+3. Core Techniques in Symbolic Artificial Intelligence
+
+Knowledge Representation is the process of encoding domain information into structured symbols so a computer program can reason about it. Common knowledge representation schemes include semantic triples, frames, semantic networks, and production rules.
+
+A Knowledge Base stores structured facts, relationships, and domain rules extracted from authoritative sources. An Inverted Index maps keywords to the exact sentences and sections where those keywords appear, enabling fast deterministic retrieval.
+
+A Rule-Based Inference Engine applies IF-THEN production rules to stored facts to derive conclusions and answer queries. Forward chaining starts from known facts and fires applicable rules until a goal is reached. Backward chaining starts from a hypothesis and works backward to verify supporting facts.
+
+4. Advantages and Limitations of Rule-Based Systems
+
+Rule-based systems provide complete transparency because every decision can be traced back to specific activated rules and source facts. They guarantee deterministic reproducibility and never invent unsupported claims outside their Knowledge Base.
+
+However, traditional rule-based systems face several limitations. Constructing and maintaining large rule sets requires manual domain engineering. Keyword-based retrieval struggles with synonyms or paraphrased queries when exact terms do not appear in the text. Symbolic parsers also have difficulty handling highly ambiguous natural language sentences.
+
+5. Applications in Academic and Enterprise Domains
+
+Symbolic AI systems are widely used in medical diagnosis, legal compliance checking, industrial fault diagnosis, financial auditing, and university instructional demonstrations. Because every output includes exact provenance such as page numbers and supporting rules, symbolic systems are especially valuable in high-accountability environments.
